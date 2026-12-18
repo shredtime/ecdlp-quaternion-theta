@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25325521.svg)](https://doi.org/10.5281/zenodo.25325521)
 
-This repository contains the manuscript source, compiled PDFs, and machine-verified Python transcripts for **Version 1 (v1)** and **Version 2 (v2)** of our investigation into deterministic subexponential algorithms and geometric rigidity barriers for the Elliptic Curve Discrete Logarithm Problem (ECDLP).
+This repository contains the manuscript source, compiled PDFs, and machine-verified Python transcripts for **Version 1 (v1)** and **Version 2 (v2)** of our investigation into deterministic subexponential algorithms and geometric rigidity barriers for the Elliptic Curve Discrete Logarithm Problem (ECDLP). 
+
+This paper was generated with the use of AI.
 
 ---
 
@@ -51,4 +53,4 @@ Exact verification on $`E/\mathbb{F}_p:\ y^2=x^3+7`$ ($`j=0`$) confirming Theore
 
 * `v1/` — Original December 17, 2026 manuscript (`main.tex`, `main.pdf`) archived under Zenodo DOI `10.5281/zenodo.25325521`.
 * `v2/` — Expanded December 18, 2026 manuscript (`v2_main.md`, `v2_main.pdf`).
-* `scripts/verify_e2_quaternion_cm.py` — Standalone Python 3 + NumPy verification suite reproducing Table 1.
+* `scripts/verify_e2_quaternion_cm.py` — Standalone Python 3 + NumPy verification suite.
