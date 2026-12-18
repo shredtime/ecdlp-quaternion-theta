@@ -21,6 +21,20 @@ This repository contains the manuscript source, compiled PDFs, and machine-verif
 * **Corollary 6.1 (Extension-Field MOV Collapse):** Combines Frey–Rück / Tate pairings with fixed-characteristic polynomial-time finite-field DLP (`LZR2026`) to break polynomial embedding degrees $`k=(n\,\log\,p)^{O(1)}`$ in deterministic $`\widetilde{O}(p^{12}(kn)^{14})`$ time.
 
 ---
+**Table 1.** Comparative complexity and concrete bit-cost impact across deployed cryptographic curve families (Pollard's rho vs. Zhang [Zhang2026], Kiltz [Kiltz2026], Version 1 [v1], and Version 2).
+
+| Curve / Standard Family | Subgroup $`\ell`$ (Bits) | Algebraic Structure | Pollard's Rho (Classical) | Zhang (`v1` Net) | Kiltz (Fourfold) | Our `v1` (Tate Net) | **Our `v2` (Theta / Quat-CM)** | **256–521b Concrete Impact (`v2`)** |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **`secp256k1`** (Bitcoin / Ethereum) | $`256`$ | $`j=0`$, $`\mathcal{O}_K = \mathbb{Z}[\omega]`$ | $`2^{126.7}`$ | $`L_q[1/2, \sqrt{12}]`$ ($`>2^{2000}`$) | $`L_\ell[1/2, 2]`$ ($`\approx 2^{659}`$) | $`L_r[1/2, \sqrt{6}]`$ ($`\approx 2^{571}`$) | **$`L_\ell[1/2, \sqrt{2}]`$** ($`E^4 \to E^2`$) | **$`2^{143.4}\text{–}2^{151.0}`$ ($`E^4`$)**; **$`2^{110.1}\text{–}2^{123.3}`$ ($`E^2`$)** |
+| **`BLS12-381` $`G_1`$ / `BN254`** (ZK-SNARKs) | $`255`$ / $`254`$ | $`j=0`$, $`\mathcal{O}_K = \mathbb{Z}[\omega]`$ | $`2^{126.2}`$ | $`L_q[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ | $`L_r[1/2, \sqrt{6}]`$ | **$`L_\ell[1/2, \sqrt{2}]`$** ($`E^4 \to E^2`$) | **$`2^{143}\text{–}2^{150}`$ ($`E^4`$)**; **$`2^{110}\text{–}2^{123}`$ ($`E^2`$)** |
+| **`BLS12-381` $`G_2`$** (Pairing Twist) | $`255`$ | Sextic twist over $`\mathbb{F}_{p^2}`$, $`\phi=\psi^2`$ | $`2^{126.2}`$ | $`L_{p^2}[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ | $`L_r[1/2, \sqrt{6}]`$ | **$`L_\ell[1/2, \sqrt{2}]`$** (Rosati floor) | **$`2^{143.4}\text{–}2^{151.0}`$ ($`E^4`$)**; **$`2^{110.1}\text{–}2^{123.3}`$ ($`E^2`$)** |
+| **384–512b CM Curves** (`BN382`, `BN512`, $`j=0`$) | $`384\text{–}512`$ | Small-discriminant CM ($`\lvert D_\phi\rvert \le \ell^{o(1)}`$) | $`2^{189.2}\text{–}2^{254.7}`$ | $`L_q[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ | $`L_r[1/2, \sqrt{6}]`$ | **$`L_\ell[1/2, \sqrt{2}]`$** | **$`2^{170.9}\text{–}2^{201.0}`$ ($`E^4`$)** (**$`13\text{–}60`$ bits below Rho**) |
+| **`NIST P-256` / `Curve25519`** (TLS / Signal) | $`256`$ / $`253`$ | Large discriminant $`\lvert D\rvert = \Theta(\ell)`$ | $`2^{127.7}`$ | $`L_q[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ ($`\approx 2^{659}`$) | $`L_q[1/2, \sqrt{12}]`$ (Rigid) | **$`L_\ell[1/2, 2]`$** (**Thm B**) | **$`2^{195.6}\text{–}2^{202.2}`$** ($`>450`$ bits saved vs. Kiltz) |
+| **`NIST P-521`** (High-Security Prime ECC) | $`521`$ | Large discriminant $`\lvert D\rvert = \Theta(\ell)`$ | $`2^{260.2}`$ | $`L_q[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ | $`L_q[1/2, \sqrt{12}]`$ (Rigid) | **$`L_\ell[1/2, 2]`$** (**Thm B**) | **$`2^{271.0}\text{–}2^{281.0}`$** (crosses Rho at $`562\text{–}596`$b) |
+| **Binary Koblitz** (`NIST K-163`–`K-571`) | $`163\text{–}571`$ | $`\mathbb{F}_{2^m}`$ Frobenius, $`\mathrm{Res}_{\mathbb{F}_{2^m}/\mathbb{F}_2}(E)`$ | $`2^{80}\text{–}2^{284}`$ | $`L_{2^m}[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ | $`L_r[1/2, \sqrt{6}]`$ | **$`L_\ell[1/2, \sqrt{2}]`$** (**Thm D**) | Rosati–torus cancellation locks floor at $`\sqrt{2}`$ |
+| **Small-p Pairing / MOV Curves** ($`k = \mathrm{poly}`$) | $`\mathrm{poly}(n\log p)`$ | $`E/\mathbb{F}_{p^n}`$, embedding degree $`k`$ | $`2^{n \log_2 p / 2}`$ | $`L_{p^n}[1/2, \sqrt{12}]`$ | $`L_\ell[1/2, 2]`$ | $`L_r[1/2, \sqrt{6}]`$ | **$`\widetilde{O}(p^{12}(kn)^{14})`$** (**Cor 6.1**) | **Polynomial-time collapse** via Frey–Rück + [LZR2026] |
+
+
 
 ## Machine-Verified Transcripts (`verify_e2_quaternion_cm.py`)
 
