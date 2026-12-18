@@ -1,77 +1,40 @@
-\# Deterministic $L[1/2]$ Elliptic Curve Discrete Logarithms: Endomorphism Acceleration, Twofold Quaternion–CM Collapse, and Geometric Rigidity
+# Deterministic $L[1/2]$ Elliptic Curve Discrete Logarithms: Endomorphism Acceleration, Twofold Quaternion–CM Collapse, and Geometric Rigidity
 
-\[\!\[DOI\](https\://zenodo.org)\](https\://doi.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25325521.svg)](https://doi.org/10.5281/zenodo.25325521)
 
-This repository contains the manuscript source, compiled PDFs, and machine-verified Python transcripts for \*\*Version 1 (v1)\*\* and \*\*Version 2 (v2)\*\* of our investigation into deterministic subexponential algorithms and geometric rigidity barriers for the Elliptic Curve Discrete Logarithm Problem (ECDLP).
+This repository contains the manuscript source, compiled PDFs, and machine-verified Python transcripts for **Version 1 (v1)** and **Version 2 (v2)** of our investigation into deterministic subexponential algorithms and geometric rigidity barriers for the Elliptic Curve Discrete Logarithm Problem (ECDLP).
 
-\---
+---
 
-\#\# Key Contributions Across Versions
+## Key Contributions Across Versions
 
-\#\#\# Version 1 (\`v1\` — Dec 17, 2026\)  
-\* \*\*Universal Rank\-$\kappa$ Tate-Degeneration Law:\*\* Proves that multi-stage operator-telescoping elliptic-net weights inside [![\\operatorname{End}\_{\\mathbb{F}\_q}(E)][image1]](https://saxarona.github.io/mathjax-viewer/?input=%5Coperatorname%7BEnd%7D_%7B%5Cmathbb%7BF%7D_q%7D\(E\)#2) reduce worst-case deterministic ECDLP from Zhang's ${L}_{q}[1/2,\sqrt{12}]$ to \*\*${L}_{r}[1/2,\sqrt{6}]$\*\* across GLV, CM, pairing-friendly, and Koblitz curves (\`secp256k1\`, \`BN254\`, \`BLS12-381\` ${G}_{1}/{G}_{2}$), and to \*\*${L}_{q}[1/2,\sqrt{3}]$\*\* on endomorphism-stabilized supersingular subgroups.  
-\* \*\*Streaming Space Collapse & Five Rigidity Theorems:\*\* Collapses working space to ${L}_{r}[1/2,1/\sqrt{6}]$ ($\approx 29\text{KB}$ leading footprint at 256 bits) and proves $c(\kappa )=\sqrt{12/\kappa }$ is the algebraic floor of Tate-degeneration pipelines.
+### Version 1 (`v1` — Dec 17, 2026)
 
-\#\#\# Version 2 (\`v2\` — Dec 18, 2026\)  
-\* \*\*Theorem A ([![L\_\\ell\[1/2, \\sqrt{2}\]][image2]](https://saxarona.github.io/mathjax-viewer/?input=L_%5Cell%5B1%2F2%2C%20%5Csqrt%7B2%7D%5D#2) via Deuring-Lifted [![\\pi\_\\ell][image3]](https://saxarona.github.io/mathjax-viewer/?input=%5Cpi_%5Cell#2)\-Pullback):\*\* Replaces scalar pullback [![\[\\ell\]][image4]](https://saxarona.github.io/mathjax-viewer/?input=%5B%5Cell%5D#2) ([![\\deg = \\ell^2][image5]](https://saxarona.github.io/mathjax-viewer/?input=%5Cdeg%20%3D%20%5Cell%5E2#2)) with Minkowski-reduced prime-ideal annihilators [![\\pi\_\\ell = a + b\\phi][image6]](https://saxarona.github.io/mathjax-viewer/?input=%5Cpi_%5Cell%20%3D%20a%20%2B%20b%5Cphi#2) ([![\\deg = c\_0 \\ell][image7]](https://saxarona.github.io/mathjax-viewer/?input=%5Cdeg%20%3D%20c_0%20%5Cell#2)) lifted via Deuring's canonical CM lift [![\\widetilde{E}/W(k)][image8]](https://saxarona.github.io/mathjax-viewer/?input=%5Cwidetilde%7BE%7D%2FW\(k\)#2), paired with native ${O}_{K}$ Canonical Number System (CNS) Voronoï digits and Hubbard–Stratonovich Gaussian smoothing—reaching \*\*[![L\_\\ell\[1/2, \\sqrt{2}\]][image9]](https://saxarona.github.io/mathjax-viewer/?input=L_%5Cell%5B1%2F2%2C%20%5Csqrt%7B2%7D%5D#2)\*\* in [![2^{O(\\sqrt{\\log \\ell})}][image10]](https://saxarona.github.io/mathjax-viewer/?input=2%5E%7BO\(%5Csqrt%7B%5Clog%20%5Cell%7D\)%7D#2) working space.  
-\* \*\*Theorems B, C & D (Complete Rigidity Closure):\*\* Separates generic prime-field curves (\`NIST P-256\`) at [![L\_\\ell\[1/2, 2\]][image11]](https://saxarona.github.io/mathjax-viewer/?input=L_%5Cell%5B1%2F2%2C%202%5D#2) via Kohel–Vélu conductance complexity, and proves via separable kernel degrees ([![\\deg \\alpha \\ge \\ell][image12]](https://saxarona.github.io/mathjax-viewer/?input=%5Cdeg%20%5Calpha%20%5Cge%20%5Cell#2)) and Universal Rosati–Torus Cancellation (${g}_{0}\times \frac{1}{{g}_{0}}=1$) that [![L\_\\ell\[1/2, \\sqrt{2}\]][image13]](https://saxarona.github.io/mathjax-viewer/?input=L_%5Cell%5B1%2F2%2C%20%5Csqrt%7B2%7D%5D#2) is an unconditional algebraic floor across all diagonal pullback-theta architectures on ${E}^{g}$ and Weil restrictions [![\\operatorname{Res}\_{\\mathbb{F}\_{q^{g\_0}}/\\mathbb{F}\_q}(E')][image14]](https://saxarona.github.io/mathjax-viewer/?input=%5Coperatorname%7BRes%7D_%7B%5Cmathbb%7BF%7D_%7Bq%5E%7Bg_0%7D%7D%2F%5Cmathbb%7BF%7D_q%7D\(E'\)#2).  
-\* \*\*Theorem E & Proposition 5.1 (Twofold Quaternion–CM Collapse ${E}^{4}\rightarrow {E}^{2}$):\*\* Collapses fourfold theta sums on ${E}^{4}$ (${P}^{15}$) onto ${E}^{2}$ (${P}^{3}$ Kummer surface) for $j=0$ and $j=1728$ curves via class-number-1 maximal quaternion orders (${O}_{{B}_{3,\infty }},{O}_{{B}_{2,\infty }}$). Combined with $G{L}_{2}({F}_{3})$ torsion splitting and level-2 Kummer simplex pruning, concrete 256-bit \`secp256k1\` operation counts drop from $>{2}^{600}$ to \*\*${2}^{143.4}\text{–}{2}^{151.0}$ (${E}^{4}$)\*\* and \*\*${2}^{110.1}\text{–}{2}^{123.3}$ (${E}^{2}$)\*\*.  
-\* \*\*Corollary 6.1 (Extension-Field MOV Collapse):\*\* Combines Frey–Rück / Tate pairings with fixed-characteristic polynomial-time finite-field DLP (\`LZR2026\`) to break polynomial embedding degrees $k=(n\log p{)}^{O(1)}$ in deterministic [![\\widetilde{O}(p^{12}(kn)^{14})][image15]](https://saxarona.github.io/mathjax-viewer/?input=%5Cwidetilde%7BO%7D\(p%5E%7B12%7D\(kn\)%5E%7B14%7D\)#2) time.
+* **Universal Rank-$\kappa$ Tate-Degeneration Law:** Proves that multi-stage operator-telescoping elliptic-net weights inside $\operatorname{End}_{\mathbb{F}_q}(E)$ reduce worst-case deterministic ECDLP from Zhang's $L_q[1/2,\sqrt{12}]$ to **$L_r[1/2,\sqrt{6}]$** across GLV, CM, pairing-friendly, and Koblitz curves (`secp256k1`, `BN254`, `BLS12-381` $G_1/G_2$), and to **$L_q[1/2,\sqrt{3}]$** on endomorphism-stabilized supersingular subgroups.
+* **Streaming Space Collapse & Five Rigidity Theorems:** Collapses working space to $L_r[1/2,1/\sqrt{6}]$ ($\approx 29\,\text{KB}$ leading footprint at 256 bits) and proves $c(\kappa)=\sqrt{12/\kappa}$ is the algebraic floor of Tate-degeneration pipelines.
 
-\---
+### Version 2 (`v2` — Dec 18, 2026)
 
-\#\# Machine-Verified Transcripts (\`verify\_e2\_quaternion\_cm.py\`)
+* **Theorem A ($L_\ell[1/2,\sqrt{2}]$ via Deuring-Lifted $\pi_\ell$-Pullback):** Replaces scalar pullback $[\ell]$ ($\deg=\ell^2$) with Minkowski-reduced prime-ideal annihilators $\pi_\ell=a+b\phi$ ($\deg=c_0\ell$) lifted via Deuring's canonical CM lift $\widetilde{E}/W(k)$, paired with native $\mathcal{O}_K$ Canonical Number System (CNS) Voronoï digits and Hubbard–Stratonovich Gaussian smoothing—reaching **$L_\ell[1/2,\sqrt{2}]$** in $2^{O(\sqrt{\log \ell})}$ working space.
+* **Theorems B, C & D (Complete Rigidity Closure):** Separates generic prime-field curves (`NIST P-256`) at $L_\ell[1/2,2]$ via Kohel–Vélu conductance complexity, and proves via separable kernel degrees ($\deg\alpha\ge\ell$) and Universal Rosati–Torus Cancellation ($g_0\times\frac{1}{g_0}=1$) that $L_\ell[1/2,\sqrt{2}]$ is an unconditional algebraic floor across all diagonal pullback-theta architectures on $E^g$ and Weil restrictions $\operatorname{Res}_{\mathbb{F}_{q^{g_0}}/\mathbb{F}_q}(E')$.
+* **Theorem E & Proposition 5.1 (Twofold Quaternion–CM Collapse $E^4\rightarrow E^2$):** Collapses fourfold theta sums on $E^4$ ($\mathbb{P}^{15}$) onto $E^2$ ($\mathbb{P}^3$ Kummer surface) for $j=0$ and $j=1728$ curves via class-number-1 maximal quaternion orders ($\mathcal{O}_{B_{3,\infty}},\ \mathcal{O}_{B_{2,\infty}}$). Combined with $GL_2(\mathbb{F}_3)$ torsion splitting and level-2 Kummer simplex pruning, concrete 256-bit `secp256k1` operation counts drop from $>2^{600}$ to **$2^{143.4}\text{–}2^{151.0}$ ($E^4$)** and **$2^{110.1}\text{–}2^{123.3}$ ($E^2$)**.
+* **Corollary 6.1 (Extension-Field MOV Collapse):** Combines Frey–Rück / Tate pairings with fixed-characteristic polynomial-time finite-field DLP (`LZR2026`) to break polynomial embedding degrees $k=(n\log p)^{O(1)}$ in deterministic $\widetilde{O}(p^{12}(kn)^{14})$ time.
 
-Exact verification on $E/{F}_{p}:{y}^{2}={x}^{3}+7$ ($j=0$) confirming Theorem E and ${\Gamma }_{x}$\-coset Heisenberg descent:
+---
 
-\| Prime $p$ \| Order [![\\ell][image16]](https://saxarona.github.io/mathjax-viewer/?input=%5Cell#2) \| Annihilator [![\\pi\_\\ell][image17]](https://saxarona.github.io/mathjax-viewer/?input=%5Cpi_%5Cell#2) \| Secrets Verified \| [![\\\|\\Phi\_x^\\dagger \\Phi\_x - \\ell I\_2\\\|\_\\infty][image18]](https://saxarona.github.io/mathjax-viewer/?input=%5C%7C%5CPhi_x%5E%5Cdagger%20%5CPhi_x%20-%20%5Cell%20I_2%5C%7C_%5Cinfty#2) \| ${P}^{3}$ Singular Values $\sigma ({S}_{2})$ \| ${\Gamma }_{x}$\-Coset Error \|  
-\| :---: \| :---: \| :---: \| :---: \| :---: \| :---: \| :---: \|  
-\| $67$  \| $79$  \| $-10-3\omega$  \| $78/78$ ([![100\\%][image19]](https://saxarona.github.io/mathjax-viewer/?input=100%5C%25#2))   \| $2.84\times 1{0}^{-14}$ \| $[4.6202,4.5266,4.4702,4.3796]$ \| $3.42\times 1{0}^{-11}$ \|  
-\| $163$ \| $139$ \| $-13-10\omega$ \| $138/138$ ([![100\\%][image20]](https://saxarona.github.io/mathjax-viewer/?input=100%5C%25#2)) \&nbsp; \| $5.68\times 1{0}^{-14}$ \| $[4.5830,4.4998,4.4987,4.4170]$ \| $7.00\times 1{0}^{-10}$ \|
+## Machine-Verified Transcripts (`verify_e2_quaternion_cm.py`)
 
-\---
+Exact verification on $E/\mathbb{F}_p:\ y^2=x^3+7$ ($j=0$) confirming Theorem E and $\Gamma_x$-coset Heisenberg descent:
 
-\#\# Repository Structure  
-\* \`v1/\` — Original December 17, 2026 manuscript (\`main.tex\`, \`main.pdf\`) archived under Zenodo DOI \`10.5281/zenodo.25325521\`.  
-\* \`v2/\` — Expanded December 18, 2026 manuscript (\`v2\_main.md\`, \`v2\_main.pdf\`).  
-\* \`scripts/verify\_e2\_quaternion\_cm.py\` — Standalone Python 3 \+ NumPy verification suite reproducing Table 1\.
+| Prime $p$ | Order $\ell$ | Annihilator $\pi_\ell$ | Secrets Verified | $\lVert\Phi_x^\dagger\Phi_x-\ell I_2\rVert_\infty$ | $\mathbb{P}^3$ Singular Values $\sigma(S_2)$ | $\Gamma_x$-Coset Error |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| $67$ | $79$ | $-10-3\omega$ | $78/78$ ($100\%$) | $2.84\times10^{-14}$ | $[4.6202,\,4.5266,\,4.4702,\,4.3796]$ | $3.42\times10^{-11}$ |
+| $163$ | $139$ | $-13-10\omega$ | $138/138$ ($100\%$) | $5.68\times10^{-14}$ | $[4.5830,\,4.4998,\,4.4987,\,4.4170]$ | $7.00\times10^{-10}$ |
 
-[image1]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAAARCAYAAACGjBGPAAABHUlEQVR4Xt2TCwoDMQhEc7TcbI+Wo7VIEeR1ovtJF7YPQuOoU01pa8/lRWEVZlydK6zw2ANnVsfZwv0LFkdm+hFWeDiVV5V3pnXZY6xglXfls2QPZdIRX4HeZ6l81B4ZslaZdMTG1j519umwz4ia8j5L5cM8YyLzHNjuPcQRGqheQs17eCoGBUAPxkTm1TA93LNl2cu8oTQj6tWixkYhwDmMHu7MGUqTRpFsWfYybyjNcH2WJ9mDcY49yPojRqxjL/OG0oyjj5HVnclJnQtFqKs4agOxwdi54zFmuvGV82Wy49h9BM3jqDmxV3m5Hj8rVF30np1HMBvU9R7Fxcy++3ayX25DTFj/1/iy2dJZbg9X+29ltIcN/Guqv8tS3oMgrs5r6qgyAAAAAElFTkSuQmCC>
+---
 
-[image2]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE8AAAAUCAYAAADMfWCyAAABV0lEQVR4Xu2WAWrFMAxDc7TerEff8PgeiSIldpLCGH1QhmVZTvO38Ut5ednkK/C8CN7LWeTPXNyJX/Hd+SyZfcP3u0r/ty7NhIw3w43CIdR5r6J3qplfpgYBzmU/APTVdSYnCsub7cS6Y2oQqDmlIzMfe5lVWE5Ew7ph54BqTuk16GHnYNoqLIflz+oGFhBFzSm9JuqJ+BzlvVEYgBlYNwybwAW1mlV6zSlPjbpspjHYPNYNw2YF8zHNULoz6xsRD2N1zmCzTPuB3bRzo0BQs0p3dvsj8J2iWcqn9G6RgxfnHvRi7SjdwfwanMU6Qj0z2uWMdsieaqBuNTsE+hylG9lerbE+w3z+zJh5un4dzh6EaQbqmIN9g2nGXfpZ9DJNEfHhLpaP9TEeCx4Q3Rn1zdjOuT4/MQjrGVk/40bhYU6cufuOZ2SDs35kd36Fx3ay/xH/ieb9vgHBSLWHlEX0IgAAAABJRU5ErkJggg==>
+## Repository Structure
 
-[image3]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAJCAYAAADtj3ZXAAAAQElEQVR4XmNgQID/eDBeQFABGsCqHqsgGsCpBiaBSwFO+XokNoYkFOASR5EAsfcj8WEA2QIUgFNiUACQd+DeAwDncRcoXF7OTgAAAABJRU5ErkJggg==>
-
-[image4]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcElEQVR4Xp2OAQrAIAzEfNp+tqf5tA3FYg0pgwVELj2prW2edb4oeyoXfKRdlW37Lu7AZN786wfmBupN2nbLE8r8faKekjmjM8qRb7iA3Qklc0ZnWV7I4QLOJiY77sC6Lgu0q7JAuyoLtDukDsDRewHIGTYK2UR9LQAAAABJRU5ErkJggg==>
-
-[image5]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAARCAYAAACBzs+aAAAA1ElEQVR4XuWTAQrDMAhFe7TerEfL0TqEOP7+1JiylCZ7IBX9Mf7Sbtu6lBonN1blgPwvTKPJpmERaMxCtGvUezOT4WjPqPfBjIbxvxW69p/FMO7IOcYX2JA3ZQl5IGL1WDMC3DmNGkTYsOQ8lPuY8zxGNZmI0P6OxRbWUL7M0wgFcq1b+hFcuss6wIMsDdKj/RW8YxrrEA+zNMxRI4POz4RH1GvCh/kyMWJprPwOZB+mewc5UOrTe8OZusaOgkHoXbL3bbB5xatPj2fMqy8BflqaP44X966AekgF9LsAAAAASUVORK5CYII=>
-
-[image6]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFEAAAAPCAYAAACcCyOxAAAA+klEQVR4Xu2Uiw3DIAxEGY3NOhqjtTopbs3FYFySRql4EhL+HIarmpQWwnNbmfIt0LswWMYQ3xgyqnlw4l8ZNUQzqun2lca6EvlWRYlqZI43r9nDB/C6Cj07epdIL+DzWc8xsHJD/3VTeAI8h2OP2f6WoVntkS8qfic9RoyeBffgu3CswUNE460WXJOYdbxnXSW08OpHYV2OY49IP3qLih9bTmoaNrGiW9xo5Y+G51imekT6uRcxjJR9/pQqWLczcdeQ7NwZlLS/T5SoBjMF1kosxupcReaEgT7kF8wYGe0HPQ3ejnqvx0X/Undg6rENDjkTh9zNzMUdeAHP5XpAoWgjhQAAAABJRU5ErkJggg==>
-
-[image7]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAAAPCAYAAAC/UHJkAAAA7UlEQVR4Xt2SAQ7CMAwD97T+bE/r04AgUozlpEIjFepJE9gJdVJ2HJr2eG5sbsx012nDJvie6b5pcRNwx3TftLgJ6Y5WnL022MPw76O+Cr7N41k/YEPpThpBHYYUYDOp7Bne19A01AHssW7g2ScPhBdXCebyxRisnciXBfTOl7YwfLzHPrFfnVfBlRyeeaBMdRkZ/3YZXJvpgSqwx9pwT9VWkOVyjf8srg9UkXUXHuJn2HNSrQo1j2dzLdNce4KXEi2GPeh10PadvSo8S82UaUN5l4kOjfwVcDbrMqKgyF+F5y+f4zzer+vy8F9wBxQGewBzuumQAAAAAElFTkSuQmCC>
-
-[image8]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADsAAAAUCAYAAAAz30VQAAABE0lEQVR4Xu2SCwrDMAxDc7TcLEfL0TY8MLia5CZt2LcPCq2kqHZpKRf/w41cjIbCt6EWw+X71r74edSfsYKZ7uEs/rLsUkRPnRnRW9DdQ/A8knkbsiKl44CGZSuKRXcwnfU6LD9NVqI8pquPxjRFls08Y89/gCF8ZrAMW9a1TvQZLN9QBHY7cUC7r+GZoUqxyxdEPTuviJ4tbRfLVxQio4NEVAa7HKUjWcY9WzIj63gy8XmGuBR+QKYjR71ImstM5jHNqYX7vizzIso3vYX7DOlnA3g5ovIO6+xEY6hM1ON9DfeOmnvzxSJsYINpiMoofQS2rJp7GUvLBGfecebsW/iIgV85xJF3HTkjWVo2wMz7aPYO7cWTJyRgxm4AAAAASUVORK5CYII=>
-
-[image9]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE8AAAAUCAYAAADMfWCyAAABV0lEQVR4Xu2WAWrFMAxDc7TerEff8PgeiSIldpLCGH1QhmVZTvO38Ut5ednkK/C8CN7LWeTPXNyJX/Hd+SyZfcP3u0r/ty7NhIw3w43CIdR5r6J3qplfpgYBzmU/APTVdSYnCsub7cS6Y2oQqDmlIzMfe5lVWE5Ew7ph54BqTuk16GHnYNoqLIflz+oGFhBFzSm9JuqJ+BzlvVEYgBlYNwybwAW1mlV6zSlPjbpspjHYPNYNw2YF8zHNULoz6xsRD2N1zmCzTPuB3bRzo0BQs0p3dvsj8J2iWcqn9G6RgxfnHvRi7SjdwfwanMU6Qj0z2uWMdsieaqBuNTsE+hylG9lerbE+w3z+zJh5un4dzh6EaQbqmIN9g2nGXfpZ9DJNEfHhLpaP9TEeCx4Q3Rn1zdjOuT4/MQjrGVk/40bhYU6cufuOZ2SDs35kd36Fx3ay/xH/ieb9vgHBSLWHlEX0IgAAAABJRU5ErkJggg==>
-
-[image10]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAARCAYAAACBzs+aAAAA40lEQVR4Xu2TCQ6DMAwEeZp/xtPytLausBRN12CuCiFGiog3PgMMw8PD2bwoXA37rDbtVbNKq7A1jkRvh6Ca6rWx21dQ+Y5mc40ssNczn38R9fs+rNuvIhsm05eoxqkLjSe/qGrOL0zMYNpBpgeNQgHm5KA2PQkvICj14MkNNnEtK+Koi3OU1sNzDszzJX4GVo1R47mjNEXVL6D/CPsUOHBoJvSgos/50C/qUaNvoPQRdgoD97I3X6NQpFS35JSQxarbX4vH+xvzVcllFBSVRFswCleAw9K+FWo4pd2C+L+4bscbQuhdINXFlvAAAAAASUVORK5CYII=>
-
-[image11]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEEAAAAQCAYAAABJJRIXAAABJUlEQVR4XsWTWwrDMAwEczTdrEfL0VpUbFCmKz/imA7kQyvtVhb0OJ7lXb4VTgobaO5Zm/GbwShMkv3eymEy74tCxJvZMj0M9ewxORfrmRyn520eQRlGMQqF0by4mPIoTeE5fKR7z1Czf+FfR+CM2kNpCjVHrXuEuxiFwkjmUzMZ245wojbUlZnMDF96JYfe9Ai8VgsVYhQKvcxe3xmZyVBetf8XH06bgRrKcENd4RxZ7bfIvOk7MwN11hWjUMjmnXSZAr0n6hb0xlr+ros0OUrzRZRuFApqtnK357T6qhcf/nMEN7Q+ojTHUDNH+ZTm0Kf8SnPoUXMv1FMwLGIUOrSyRrmbsXSECIMMdY+7D3gC7v4YRmEzK0fcdgT138sYndvBZc8PtsmIreTH/GkAAAAASUVORK5CYII=>
-
-[image12]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEEAAAAPCAYAAAC7paJZAAAA90lEQVR4Xt2SCwrDMAxDc7TcLEfr0bYZalCF5KUt27o+CETyJ3Zpa5r+OgubN+TBBvM24c/J/co9y+APibnOzob1Za8yeAHOfIyyDhurxN7qx8MfcHd5CeYfZeYdxu7Ixh4di6C2j6ywz/oIsx/D5qgAe0p3uCOsERVLb2zc/eBMDvtWNVje4yxw0ss4whpRMddnlqjrbBpw7g3KRM8WAjOLuD7Or1ja/prA1qgAe6yDmcURN7jyHEc+WFLWqqDSAzTesz5Phxij+rLnmM2rwB6yHw7khlO+0uwhKs76k8Rbnc0zjPUovrnYz1HLKu/25C+ufvVL8wQrXoE79eeELQAAAABJRU5ErkJggg==>
-
-[image13]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE8AAAAUCAYAAADMfWCyAAABV0lEQVR4Xu2WAWrFMAxDc7TerEff8PgeiSIldpLCGH1QhmVZTvO38Ut5ednkK/C8CN7LWeTPXNyJX/Hd+SyZfcP3u0r/ty7NhIw3w43CIdR5r6J3qplfpgYBzmU/APTVdSYnCsub7cS6Y2oQqDmlIzMfe5lVWE5Ew7ph54BqTuk16GHnYNoqLIflz+oGFhBFzSm9JuqJ+BzlvVEYgBlYNwybwAW1mlV6zSlPjbpspjHYPNYNw2YF8zHNULoz6xsRD2N1zmCzTPuB3bRzo0BQs0p3dvsj8J2iWcqn9G6RgxfnHvRi7SjdwfwanMU6Qj0z2uWMdsieaqBuNTsE+hylG9lerbE+w3z+zJh5un4dzh6EaQbqmIN9g2nGXfpZ9DJNEfHhLpaP9TEeCx4Q3Rn1zdjOuT4/MQjrGVk/40bhYU6cufuOZ2SDs35kd36Fx3ay/xH/ieb9vgHBSLWHlEX0IgAAAABJRU5ErkJggg==>
-
-[image14]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGEAAAAUCAYAAACd6VPRAAABhklEQVR4Xu2UAY7DMAgE8zR+lqflaXdCNSpdLWC7Te6SZqTI9noBG1ddlps9+UHhpp9PNE9zYB6BNQUD17bW8VvAxhmyPPujc/usRxiH6yFYMCvyjWR9wB9vRBT/AjNlxa9Edcds3+9lPkGBwRLcj/AA93HdSxmHhpVoCurMo0T6GfF3ETcfpeyJGrb26TwKQN3WqJ+F6tzYi8qfUcaiAYtnmp8zj+F1cfN3wXp4poye/RXWs5SxzIBa1mBDDxz5tjb6S+2B1WZnQCpPtp/tMUo/M/RqCtMF1vYIzDsLyzXyCHYmxrr05eilzMUMqmHj0CdtRJ2hHvsqtAE9sFwjdRS7I5LliPSMMMYfGItqI1gg89rcdI1FtjaynB5po+XAWhX+LD2gT5qWfXa207GhQBBYY4M80V6kR4z6ZziiRhcjBzGvjxE3V6J8kZ4xE3M5sAk9jzACy3cUf1FzCGzOurz+bUUXiPQIrHMUep9/T09zdM8/jGkzCAo3DwSFndCHm328myvyC0lXtkNiAr0VAAAAAElFTkSuQmCC>
-
-[image15]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAAAXCAYAAACPm4iNAAABsElEQVR4Xu2TAW7CUAxDe7TerEfr0bYFEZT522nSfa1j6pMqiP3jHwIsy83Nf2P/ej5QBI78G4Etzp41vMdlYn1TJFucWvZZWM7sO2aRzZN5l4KDxRq9q1Hz/MUfwwscDBe8hfpqcNZI5qWsy/e/bBaUeYqsJ/OQynw/JctGr/TDwCaH6UyrkPXtKDxRPaarnioq20Av1ugZTHuRmcwrfWMElmWsKBRQWV1UDur2Zfpjnr2WsMMYFkE/O3tEtzc7n3kdVI7SDeVRnYqB6oKjvi/jr9xzYh7TIkxzomd3ZTNiHWHe0UyZNwiDCOAZdt61ytkOqj/ek71WZ1lROMlwhwkbioCdWaFGPAM9rLuoflxmRHlYRzKvw5AzCIAtDs9g7XTOVlgX3W+68hz0sY5kXocdhaNg9kGwdlBnC++i+l1n8xmm2f2oKTKvw5CjBjSUxzQDddXfgfVjrr9nWqxd26LxhGlnwHsfMBE/RKSqY30GloFadcGKzOsis3yh2WId5XcyqrAc1Nh9WG9Ec5R+hmlZO9QWbB/iHZm2lJngUFjP5F2yZ2Y98EB79efm5nf4BORz5JPeJOZPAAAAAElFTkSuQmCC>
-
-[image16]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAALCAYAAAC3ZUeVAAAAKklEQVR4XmNgQAX70fhw8B8bB6sgHDhAafyqQAAkiCGBIQACxAuCAFwCANhCDPQB3D+hAAAAAElFTkSuQmCC>
-
-[image17]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAJCAYAAADtj3ZXAAAAQElEQVR4XmNgQID/eDBeQFABGsCqHqsgGsCpBiaBSwFO+XokNoYkFOASR5EAsfcj8WEA2QIUgFNiUACQd+DeAwDncRcoXF7OTgAAAABJRU5ErkJggg==>
-
-[image18]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAAATCAYAAACTOyOdAAABmUlEQVR4Xu2SC27EIAxEczTfLEfjaK0sxavZqW0MYdOozZNQYPwFZ9s+Q2Ph4eHh4T580XcGjD2T5w6s7l9YmKEyJLVl9lFW51tF1tNsz8LCDJUh7VtuNxoLAZVcV9Pr6bZD0kdX3YbUG1ZvSBprOe2sOe9Adi9F7cJiAWFhhmhI+IA8nKjh7ME5Hvdc+2rwPlEvkd5DWJghG5LhDYn9M9ifY/GRfoPoDQy+/wjCwgxeg/yo3GSjcw/Ox7Fsv5pe7TP9CQszeEPiMw9ptGn251g+j2C5eyuj5+PZsvsgwsIMVoAL7aDhXmHfClG87hucr4bv5uHZ+Q4RwsIM0ZAQtdk6C+aSd9MbNrhVdSM0t9XyqNTP7ELnffNzetoLM4QOW+1vG6Gaq9LbGbz8XCt9vIPMLiwAXn2XzNEa5JUxmi+jZ1+F1pHjixovj0g3BPaer6f9wJxKzgEYu8P+LJZLULwRlTcT2DfYG5rD099YMSRjZY4VuT6J9ocrQlgA8K7pvVPjICty/DWEhRlWDElj9+OrNLD9d4SFKt+AbtVkBUKJjgAAAABJRU5ErkJggg==>
-
-[image19]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAMCAYAAADlPXT9AAAAq0lEQVR4Xr2UUQ6EQAhD52jcbI62R1vtZlixFtAfXzKRaUtAPxzjHb77sfVUZPqfKgAv8z8j96PmuVjPwz4DMzYwUbd1HO7hJeLQKpuiQp3Gfnw51HZYZV+KCnbaE3+G+jbdACcb6rCPZVi7jQp3WuczqrfKS7PTOj/S9UlUsNPYn0Jzqr4UFYRmQlO131kDrPH9go3zDxD3SLUEeOI7k4W3UUsB6FgOH+THBs5fWaMvK4TWAAAAAElFTkSuQmCC>
-
-[image20]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACUAAAAMCAYAAADlPXT9AAAAq0lEQVR4Xr2UUQ6EQAhD52jcbI62R1vtZlixFtAfXzKRaUtAPxzjHb77sfVUZPqfKgAv8z8j96PmuVjPwz4DMzYwUbd1HO7hJeLQKpuiQp3Gfnw51HZYZV+KCnbaE3+G+jbdACcb6rCPZVi7jQp3WuczqrfKS7PTOj/S9UlUsNPYn0Jzqr4UFYRmQlO131kDrPH9go3zDxD3SLUEeOI7k4W3UUsB6FgOH+THBs5fWaMvK4TWAAAAAElFTkSuQmCC>
+* `v1/` — Original December 17, 2026 manuscript (`main.tex`, `main.pdf`) archived under Zenodo DOI `10.5281/zenodo.25325521`.
+* `v2/` — Expanded December 18, 2026 manuscript (`v2_main.md`, `v2_main.pdf`).
+* `scripts/verify_e2_quaternion_cm.py` — Standalone Python 3 + NumPy verification suite reproducing Table 1.
